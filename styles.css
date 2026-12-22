@@ -30,6 +30,7 @@ main {
 }
 
 .block:nth-child(2) {
+  opacity: 0;
   animation-delay: 1s;
 }
 
