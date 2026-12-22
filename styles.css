@@ -11,7 +11,7 @@ body {
 body {
   background: #fff;
   color: #000;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   text-transform: lowercase;
 }
 
@@ -25,12 +25,16 @@ main {
 .block {
   grid-area: 1 / 1;
   margin: 0;
-  font-size: clamp(2rem, 8vw, 4.5rem);
+  font-size: clamp(6rem, 24vw, 13.5rem);
   animation: blink 2s steps(1, end) infinite;
 }
 
 .block:nth-child(2) {
   animation-delay: 1s;
+}
+
+.accent {
+  color: #ff77bf;
 }
 
 @keyframes blink {
