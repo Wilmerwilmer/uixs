@@ -29,13 +29,20 @@ main {
   justify-content: flex-end;
   gap: 1rem;
   padding: 8vw;
-  border-top: 1px solid var(--line);
 }
 
-.kicker {
+.kicker,
+.label,
+.note,
+.work p,
+.lede {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.kicker,
+.label {
   margin: 0;
   color: var(--muted);
-  font-family: ui-sans-serif, system-ui, sans-serif;
   font-size: 0.75rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -50,15 +57,31 @@ h1 {
 }
 
 .lede,
-.note {
+.note,
+.work p {
   margin: 0;
   max-width: 28rem;
-  font-family: ui-sans-serif, system-ui, sans-serif;
   line-height: 1.5;
 }
 
 .lede {
   font-size: 1.125rem;
+}
+
+.work {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
 }
 
 .note {
